@@ -1,0 +1,10 @@
+.button-container {
+  /* Essas tres não funcionam no css e sim inline */
+  position: absolute;
+  bottom: 50;
+  left: 50;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 30%;
+}

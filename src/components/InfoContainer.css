@@ -1,0 +1,14 @@
+.info-container {
+  /* Essas tres não funcionam no css e sim inline */
+  /* position: absolute;
+  top: 10;
+  left: 10; */
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 5px;
+  border-radius: 6px;
+  max-width: 500px;
+}
